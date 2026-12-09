@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-08T11:34:00.720Z",
+  "checkedAt": "2026-12-09T12:14:26.677Z",
   "sources": [
     {
       "sourceId": "chisinau",
-      "checkedAt": "2026-12-08T11:29:24.344Z",
+      "checkedAt": "2026-12-09T12:10:35.586Z",
       "ok": true,
       "tls": "ok",
-      "docCount": 247,
+      "docCount": 248,
       "quarantined": 0,
       "brokenLinks": [
         {
@@ -20,24 +20,24 @@
           "foundOn": "https://www.chisinau.md/ro/proiectul-regulamentului-privind-raporturile-juridice-de-superficie-si-locatiune-20820.html"
         },
         {
-          "url": "https://www.chisinau.md/doct.php?l=ro&id=30435&idc=408&t=/Consiliul/Activitatea-Consiliului/Decizii-CMC/Decizia-nr-126-din-23-iulie-2020-Cu-privire-la-aprobarea-Regulamentului-indicatorilor-de-performanta-pentru-serviciul-public-de-alimentare-cu-apa-i-canalizare-din-municipiul-Chiinau",
+          "url": "https://www.chisinau.md/doct.php?l=ro&idc=408&id=30436",
           "status": 404,
           "foundOn": "https://www.chisinau.md/ro/sa-apa-canal-chisinau-20361.html"
         },
         {
-          "url": "https://www.chisinau.md/doct.php?l=ro&idc=408&id=30436",
+          "url": "https://www.chisinau.md/doct.php?l=ro&id=30435&idc=408&t=/Consiliul/Activitatea-Consiliului/Decizii-CMC/Decizia-nr-126-din-23-iulie-2020-Cu-privire-la-aprobarea-Regulamentului-indicatorilor-de-performanta-pentru-serviciul-public-de-alimentare-cu-apa-i-canalizare-din-municipiul-Chiinau",
           "status": 404,
           "foundOn": "https://www.chisinau.md/ro/sa-apa-canal-chisinau-20361.html"
         }
       ],
       "wp": false,
       "status": 200,
-      "ms": 2451,
-      "latestContentAt": "2026-12-07T00:00:00.000Z"
+      "ms": 1833,
+      "latestContentAt": "2026-12-09T00:00:00.000Z"
     },
     {
       "sourceId": "suburbii",
-      "checkedAt": "2026-12-08T11:29:24.351Z",
+      "checkedAt": "2026-12-09T12:10:35.593Z",
       "ok": true,
       "tls": "ok",
       "docCount": 60,
@@ -45,12 +45,12 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 4886,
-      "latestContentAt": "2026-12-07T16:11:57.000Z"
+      "ms": 4010,
+      "latestContentAt": "2026-12-08T17:20:33.000Z"
     },
     {
       "sourceId": "proiecte",
-      "checkedAt": "2026-12-08T11:29:24.352Z",
+      "checkedAt": "2026-12-09T12:10:35.594Z",
       "ok": true,
       "tls": "ok",
       "docCount": 29,
@@ -58,12 +58,12 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 1524,
+      "ms": 951,
       "contactUrl": "https://proiecte.chisinau.md/ro/contact"
     },
     {
       "sourceId": "mobilitate",
-      "checkedAt": "2026-12-08T11:29:24.352Z",
+      "checkedAt": "2026-12-09T12:10:35.595Z",
       "ok": true,
       "tls": "ok",
       "docCount": 121,
@@ -71,13 +71,13 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 1769,
+      "ms": 1435,
       "contactUrl": "https://mobilitatechisinau.md/?page_id=6755",
       "latestContentAt": "2026-12-08T00:52:15.000Z"
     },
     {
       "sourceId": "rtec",
-      "checkedAt": "2026-12-08T11:29:24.353Z",
+      "checkedAt": "2026-12-09T12:10:35.595Z",
       "ok": true,
       "tls": "ok",
       "docCount": 77,
@@ -85,13 +85,13 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 3061,
+      "ms": 1142,
       "contactUrl": "https://rtec.md/contact",
       "latestContentAt": "2026-12-04T08:59:38.000Z"
     },
     {
       "sourceId": "autourban",
-      "checkedAt": "2026-12-08T11:29:24.353Z",
+      "checkedAt": "2026-12-09T12:10:35.596Z",
       "ok": true,
       "tls": "ok",
       "docCount": 36,
@@ -99,16 +99,16 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 1332,
+      "ms": 1169,
       "contactUrl": "https://autourban.md/ro/contacte",
       "latestContentAt": "2026-12-04"
     },
     {
       "sourceId": "exdrupo",
-      "checkedAt": "2026-12-08T11:29:24.354Z",
+      "checkedAt": "2026-12-09T12:10:35.597Z",
       "ok": true,
       "tls": "ok",
-      "docCount": 53,
+      "docCount": 63,
       "quarantined": 0,
       "brokenLinks": [
         {
@@ -119,13 +119,13 @@
       ],
       "wp": true,
       "status": 200,
-      "ms": 1878,
+      "ms": 1601,
       "contactUrl": "https://exdrupo.md/contacte",
-      "latestContentAt": "2026-12-03T07:09:32.000Z"
+      "latestContentAt": "2026-12-08T12:45:17.000Z"
     },
     {
       "sourceId": "dgaurf",
-      "checkedAt": "2026-12-08T11:29:24.354Z",
+      "checkedAt": "2026-12-09T12:10:35.597Z",
       "ok": true,
       "tls": "ok",
       "docCount": 42,
@@ -144,13 +144,13 @@
       ],
       "wp": false,
       "status": 200,
-      "ms": 2792,
+      "ms": 1895,
       "contactUrl": "https://dgaurf.md/ro/contact",
       "latestContentAt": "2024-02-15"
     },
     {
       "sourceId": "dglca",
-      "checkedAt": "2026-12-08T11:29:46.915Z",
+      "checkedAt": "2026-12-09T12:10:51.546Z",
       "ok": true,
       "tls": "ok",
       "docCount": 24,
@@ -158,13 +158,13 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 1917,
+      "ms": 1195,
       "contactUrl": "https://dglca.md/contact",
-      "latestContentAt": "2026-12-01T08:09:50.000Z"
+      "latestContentAt": "2026-12-08T14:38:08.000Z"
     },
     {
       "sourceId": "autosalubritate",
-      "checkedAt": "2026-12-08T11:29:52.165Z",
+      "checkedAt": "2026-12-09T12:10:55.714Z",
       "ok": true,
       "tls": "ok",
       "docCount": 72,
@@ -178,25 +178,25 @@
       ],
       "wp": true,
       "status": 200,
-      "ms": 828,
+      "ms": 661,
       "contactUrl": "https://autosalubritate.md/informatie-de-contact",
       "latestContentAt": "2026-12-07T07:13:00.000Z"
     },
     {
       "sourceId": "acc",
-      "checkedAt": "2026-12-08T11:29:53.772Z",
+      "checkedAt": "2026-12-09T12:11:01.648Z",
       "ok": true,
       "tls": "ok",
       "docCount": 27,
       "quarantined": 0,
       "brokenLinks": [
         {
-          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Multianuale/Web%20accmd/Files/Hot%C4%83r%C3%A2rea%20nr.%20580%20din%2008.10.2024%20Tarif%20ET.pdf",
+          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Multianuale/Web%20accmd/Files/Hot%C4%83r%C3%A2rea%20nr.%205%20din%2003.01.2025%20Tarif%20ET.pdf",
           "status": 403,
           "foundOn": "https://www.acc.md/"
         },
         {
-          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Multianuale/Web%20accmd/Files/Hot%C4%83r%C3%A2rea%20nr.%205%20din%2003.01.2025%20Tarif%20ET.pdf",
+          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Multianuale/Web%20accmd/Files/Hot%C4%83r%C3%A2rea%20nr.%20580%20din%2008.10.2024%20Tarif%20ET.pdf",
           "status": 403,
           "foundOn": "https://www.acc.md/"
         },
@@ -216,12 +216,12 @@
           "foundOn": "https://www.acc.md/"
         },
         {
-          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Web%20accmd/Files/Aprobare%20CTP%202023%20HANRE%20215%20din%2027-03-2024.pdf",
+          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Multianuale/Web%20accmd/Files/HCA%20575%20din%2007.10.2025%20CB%20AC.pdf",
           "status": 403,
           "foundOn": "https://www.acc.md/"
         },
         {
-          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Multianuale/Web%20accmd/Files/HCA%20575%20din%2007.10.2025%20CB%20AC.pdf",
+          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Web%20accmd/Files/Aprobare%20CTP%202023%20HANRE%20215%20din%2027-03-2024.pdf",
           "status": 403,
           "foundOn": "https://www.acc.md/"
         },
@@ -241,25 +241,25 @@
           "foundOn": "https://www.acc.md/"
         },
         {
-          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Multianuale/Web%20accmd/Files/HCA%20nr.%20761%20din%2009.12.2025%20planul%20de%20investi%C8%9Bii%20AC%202025.pdf",
+          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Web%20accmd/Files/Aprobari%20HANRE%20nr%20763%20din%2012.12.2023%20Plan%20investitii%202024.pdf",
           "status": 403,
           "foundOn": "https://www.acc.md/"
         },
         {
-          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Web%20accmd/Files/Aprobari%20HANRE%20nr%20763%20din%2012.12.2023%20Plan%20investitii%202024.pdf",
+          "url": "https://accmd.sharepoint.com/sites/Partajari/DAE/Multianuale/Web%20accmd/Files/HCA%20nr.%20761%20din%2009.12.2025%20planul%20de%20investi%C8%9Bii%20AC%202025.pdf",
           "status": 403,
           "foundOn": "https://www.acc.md/"
         }
       ],
       "wp": false,
       "status": 200,
-      "ms": 1509,
+      "ms": 1022,
       "contactUrl": "https://www.acc.md/contacts",
       "latestContentAt": "2026-08-06"
     },
     {
       "sourceId": "agsv",
-      "checkedAt": "2026-12-08T11:30:00.251Z",
+      "checkedAt": "2026-12-09T12:11:04.492Z",
       "ok": true,
       "tls": "ok",
       "docCount": 85,
@@ -267,13 +267,13 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 1169,
+      "ms": 1074,
       "contactUrl": "https://agsv.md/diagrama-defrisare-curatare-a-arborilor-2",
-      "latestContentAt": "2026-12-08T10:43:41.000Z"
+      "latestContentAt": "2026-12-09T11:19:37.000Z"
     },
     {
       "sourceId": "dgets",
-      "checkedAt": "2026-12-08T11:30:02.441Z",
+      "checkedAt": "2026-12-09T12:11:05.495Z",
       "ok": true,
       "tls": "ok",
       "docCount": 37,
@@ -287,13 +287,13 @@
       ],
       "wp": false,
       "status": 200,
-      "ms": 1191,
+      "ms": 1129,
       "contactUrl": "https://chisinauedu.dgets.md/contact-us",
       "latestContentAt": "2026-12-08"
     },
     {
       "sourceId": "dets-riscani",
-      "checkedAt": "2026-12-08T11:30:09.905Z",
+      "checkedAt": "2026-12-09T12:11:05.855Z",
       "ok": true,
       "tls": "ok",
       "docCount": 158,
@@ -301,27 +301,27 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 2228,
+      "ms": 614,
       "contactUrl": "https://detsriscani.md/contacte",
-      "latestContentAt": "2026-12-08T08:13:04.000Z"
+      "latestContentAt": "2026-12-09T10:16:22.000Z"
     },
     {
       "sourceId": "dets-ciocana",
-      "checkedAt": "2026-12-08T11:30:09.977Z",
+      "checkedAt": "2026-12-09T12:11:07.472Z",
       "ok": true,
       "tls": "ok",
-      "docCount": 0,
+      "docCount": 157,
       "quarantined": 0,
       "brokenLinks": [],
-      "wp": false,
+      "wp": true,
       "status": 200,
-      "ms": 902,
-      "blocked": true,
-      "error": "reachable, but no indexable text (JavaScript-only site)"
+      "ms": 2364,
+      "contactUrl": "https://detsciocana.educ.md/contacte",
+      "latestContentAt": "2026-12-09T13:57:35.000Z"
     },
     {
       "sourceId": "dets-centru",
-      "checkedAt": "2026-12-08T11:30:12.586Z",
+      "checkedAt": "2026-12-09T12:11:18.145Z",
       "ok": true,
       "tls": "ok",
       "docCount": 167,
@@ -329,13 +329,13 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 2016,
+      "ms": 2603,
       "contactUrl": "https://detscentru.md/contacte",
       "latestContentAt": "2026-12-08T10:40:30.000Z"
     },
     {
       "sourceId": "dets-buiucani",
-      "checkedAt": "2026-12-08T11:30:20.484Z",
+      "checkedAt": "2026-12-09T12:11:24.049Z",
       "ok": true,
       "tls": "ok",
       "docCount": 93,
@@ -343,13 +343,13 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 1390,
+      "ms": 1012,
       "contactUrl": "https://buiucanidets.md/contacte",
-      "latestContentAt": "2026-11-07T08:03:09.000Z"
+      "latestContentAt": "2026-12-08T18:08:57.000Z"
     },
     {
       "sourceId": "dets-botanica",
-      "checkedAt": "2026-12-08T11:30:20.736Z",
+      "checkedAt": "2026-12-09T12:11:28.201Z",
       "ok": true,
       "tls": "ok",
       "docCount": 106,
@@ -357,13 +357,13 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 1741,
+      "ms": 1054,
       "contactUrl": "https://detsbotanica.md/contacte",
-      "latestContentAt": "2026-12-04T10:49:02.000Z"
+      "latestContentAt": "2026-12-08T17:18:10.000Z"
     },
     {
       "sourceId": "educatieonline",
-      "checkedAt": "2026-12-08T11:30:21.885Z",
+      "checkedAt": "2026-12-09T12:11:36.388Z",
       "ok": true,
       "tls": "ok",
       "docCount": 26,
@@ -371,11 +371,11 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 1518
+      "ms": 1386
     },
     {
       "sourceId": "extrascolar",
-      "checkedAt": "2026-12-08T11:30:41.465Z",
+      "checkedAt": "2026-12-09T12:11:40.382Z",
       "ok": true,
       "tls": "ok",
       "docCount": 11,
@@ -389,12 +389,12 @@
       ],
       "wp": false,
       "status": 200,
-      "ms": 662,
+      "ms": 449,
       "contactUrl": "https://extrascolar.md/contacts"
     },
     {
       "sourceId": "egradinita",
-      "checkedAt": "2026-12-08T11:30:42.464Z",
+      "checkedAt": "2026-12-09T12:11:44.387Z",
       "ok": true,
       "tls": "ok",
       "docCount": 142,
@@ -402,11 +402,11 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 13827
+      "ms": 3582
     },
     {
       "sourceId": "escoala",
-      "checkedAt": "2026-12-08T11:30:42.661Z",
+      "checkedAt": "2026-12-09T12:11:46.741Z",
       "ok": true,
       "tls": "ok",
       "docCount": 12,
@@ -414,11 +414,11 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 13702
+      "ms": 3882
     },
     {
       "sourceId": "dgams",
-      "checkedAt": "2026-12-08T11:30:43.012Z",
+      "checkedAt": "2026-12-09T12:11:48.332Z",
       "ok": true,
       "tls": "ok",
       "docCount": 126,
@@ -426,27 +426,73 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 2347,
+      "ms": 1206,
       "contactUrl": "https://dgams.md/contacte",
       "latestContentAt": "2026-11-14T12:06:18.000Z"
     },
     {
       "sourceId": "help",
-      "checkedAt": "2026-12-08T11:30:44.063Z",
+      "checkedAt": "2026-12-09T12:11:50.230Z",
       "ok": true,
       "tls": "ok",
       "docCount": 138,
       "quarantined": 1,
-      "brokenLinks": [],
+      "brokenLinks": [
+        {
+          "url": "https://help.chisinau.md/contacte-2",
+          "status": 502,
+          "foundOn": "https://help.chisinau.md/"
+        },
+        {
+          "url": "https://help.chisinau.md/en/healthcare-2",
+          "status": 502,
+          "foundOn": "https://help.chisinau.md/en/we-offer/"
+        },
+        {
+          "url": "https://help.chisinau.md/contacte",
+          "status": 502,
+          "foundOn": "https://help.chisinau.md/"
+        },
+        {
+          "url": "https://help.chisinau.md/en/education-2",
+          "status": 502,
+          "foundOn": "https://help.chisinau.md/en/we-offer/"
+        },
+        {
+          "url": "https://help.chisinau.md/en/social-protection-2",
+          "status": 502,
+          "foundOn": "https://help.chisinau.md/en/we-offer/"
+        },
+        {
+          "url": "https://help.chisinau.md/en/job-vacancies-2",
+          "status": 502,
+          "foundOn": "https://help.chisinau.md/en/we-offer/"
+        },
+        {
+          "url": "https://help.chisinau.md/en/activities-for-children-2",
+          "status": 502,
+          "foundOn": "https://help.chisinau.md/en/we-offer/"
+        },
+        {
+          "url": "https://help.chisinau.md/en/complaints-and-questions-2",
+          "status": 502,
+          "foundOn": "https://help.chisinau.md/en/we-offer/"
+        },
+        {
+          "url": "https://help.chisinau.md/protectie-sociala-2",
+          "status": 502,
+          "foundOn": "https://help.chisinau.md/"
+        }
+      ],
       "wp": true,
       "status": 200,
-      "ms": 7033,
+      "ms": 6313,
       "contactUrl": "https://help.chisinau.md/contacte",
       "latestContentAt": "2026-11-23T16:07:26.000Z"
     },
     {
       "sourceId": "amt-botanica",
-      "checkedAt": "2026-12-08T11:30:52.898Z",
+      "checkedAt": "2026-12-09T12:11:52.548Z",
       "ok": true,
       "tls": "ok",
       "docCount": 92,
@@ -454,16 +500,16 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 1100,
+      "ms": 765,
       "contactUrl": "https://amt-botanica.md/contacte",
-      "latestContentAt": "2026-12-04T11:22:13.000Z"
+      "latestContentAt": "2026-12-09T11:24:53.000Z"
     },
     {
       "sourceId": "amt-centru",
-      "checkedAt": "2026-12-08T11:30:53.367Z",
+      "checkedAt": "2026-12-09T12:11:59.779Z",
       "ok": true,
       "tls": "ok",
-      "docCount": 136,
+      "docCount": 138,
       "quarantined": 0,
       "brokenLinks": [
         {
@@ -474,13 +520,13 @@
       ],
       "wp": true,
       "status": 200,
-      "ms": 1287,
+      "ms": 921,
       "contactUrl": "https://amt-centru.md/contacte",
-      "latestContentAt": "2026-12-03T17:42:27.000Z"
+      "latestContentAt": "2026-12-08T18:21:47.000Z"
     },
     {
       "sourceId": "amt-buiucani",
-      "checkedAt": "2026-12-08T11:31:18.853Z",
+      "checkedAt": "2026-12-09T12:12:03.096Z",
       "ok": true,
       "tls": "ok",
       "docCount": 118,
@@ -488,13 +534,13 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 1959,
+      "ms": 1379,
       "contactUrl": "https://amtbuiucani.md/contacte",
       "latestContentAt": "2026-11-27T10:59:50.000Z"
     },
     {
       "sourceId": "amt-ciocana",
-      "checkedAt": "2026-12-08T11:31:22.711Z",
+      "checkedAt": "2026-12-09T12:12:15.903Z",
       "ok": true,
       "tls": "ok",
       "docCount": 32,
@@ -508,13 +554,13 @@
       ],
       "wp": false,
       "status": 200,
-      "ms": 1305,
+      "ms": 984,
       "contactUrl": "https://amt-ciocana.md/contacte.html",
       "latestContentAt": "2026-03-04"
     },
     {
       "sourceId": "amt-riscani",
-      "checkedAt": "2026-12-08T11:31:41.430Z",
+      "checkedAt": "2026-12-09T12:12:24.385Z",
       "ok": true,
       "tls": "invalid",
       "docCount": 36,
@@ -522,12 +568,12 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 918,
+      "ms": 704,
       "latestContentAt": "2023-06-14"
     },
     {
       "sourceId": "pretura-botanica",
-      "checkedAt": "2026-12-08T11:31:47.354Z",
+      "checkedAt": "2026-12-09T12:12:24.755Z",
       "ok": true,
       "tls": "ok",
       "docCount": 24,
@@ -535,15 +581,15 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 2212,
+      "ms": 1147,
       "latestContentAt": "2026-12-02"
     },
     {
       "sourceId": "pretura-centru",
-      "checkedAt": "2026-12-08T11:31:58.765Z",
+      "checkedAt": "2026-12-09T12:12:30.554Z",
       "ok": true,
       "tls": "ok",
-      "docCount": 98,
+      "docCount": 99,
       "quarantined": 0,
       "brokenLinks": [
         {
@@ -554,13 +600,13 @@
       ],
       "wp": true,
       "status": 200,
-      "ms": 1474,
+      "ms": 794,
       "contactUrl": "https://chisinaucentru.md/contacte",
-      "latestContentAt": "2026-12-03T14:09:05.000Z"
+      "latestContentAt": "2026-12-09T10:16:34.000Z"
     },
     {
       "sourceId": "pretura-ciocana",
-      "checkedAt": "2026-12-08T11:32:05.187Z",
+      "checkedAt": "2026-12-09T12:12:33.009Z",
       "ok": true,
       "tls": "ok",
       "docCount": 27,
@@ -568,18 +614,23 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 1142,
+      "ms": 1041,
       "contactUrl": "https://ciocana.md/contacte",
       "latestContentAt": "2026-11-19"
     },
     {
       "sourceId": "pretura-riscani",
-      "checkedAt": "2026-12-08T11:32:10.637Z",
+      "checkedAt": "2026-12-09T12:12:44.042Z",
       "ok": true,
       "tls": "ok",
-      "docCount": 21,
+      "docCount": 20,
       "quarantined": 0,
       "brokenLinks": [
+        {
+          "url": "https://rascani.md/primaria-municipiului-chisinau-organizeaza-in-incinta-preturii-sectorului-riscani-consultari-publice-asupra-proiectelor-de-decizie-cu-privire-la-aprobarea-si-punerea-in-aplicare-a-taxelor-locale-pentru-anul-2027-si-cu-privire-la-aprobarea-bugetului-municipal-chisinau-pentru-anul-2027-in-format-fizic",
+          "status": 403,
+          "foundOn": "https://rascani.md/"
+        },
         {
           "url": "https://rascani.md/anunt-privind-organizarea-consultarilor-publice-a-proiectului-planul-urbanistic-zonal-in-vederea-valorificarii-terenurilor-cu-nr-cadastrale-01004241649-si-01004241650-cuprinse-in-perimetrul-strazilor-tudor-vladimirescu-andrei-doga-str-la-florarii-str-la-ii-florarii",
           "status": 403,
@@ -596,6 +647,11 @@
           "foundOn": "https://rascani.md/"
         },
         {
+          "url": "https://rascani.md/adresa-str-kiev-3-tel-373-22-44-10-98-mail-preturariscanigmailcom",
+          "status": 404,
+          "foundOn": "https://rascani.md/"
+        },
+        {
           "url": "https://rascani.md/harta-sectorului-riscani",
           "status": 404,
           "foundOn": "https://rascani.md/"
@@ -606,7 +662,7 @@
           "foundOn": "https://rascani.md/"
         },
         {
-          "url": "https://rascani.md/adresa-str-kiev-3-tel-373-22-44-10-98-mail-preturariscanigmailcom",
+          "url": "https://rascani.md/administratia-preturii",
           "status": 404,
           "foundOn": "https://rascani.md/"
         },
@@ -616,17 +672,12 @@
           "foundOn": "https://rascani.md/"
         },
         {
-          "url": "https://rascani.md/administratia-preturii",
-          "status": 404,
-          "foundOn": "https://rascani.md/"
-        },
-        {
           "url": "https://rascani.md/proiecte-realizate",
           "status": 404,
           "foundOn": "https://rascani.md/"
         },
         {
-          "url": "https://rascani.md/informatii-publice-38",
+          "url": "https://rascani.md/servicii-prestate",
           "status": 404,
           "foundOn": "https://rascani.md/"
         },
@@ -636,7 +687,12 @@
           "foundOn": "https://rascani.md/"
         },
         {
-          "url": "https://rascani.md/servicii-prestate",
+          "url": "https://rascani.md/informatii-publice-38",
+          "status": 404,
+          "foundOn": "https://rascani.md/"
+        },
+        {
+          "url": "https://rascani.md/administratia-preturii/comisiile-constituite-pe-linga-pretura-sectorului-riscani",
           "status": 404,
           "foundOn": "https://rascani.md/"
         },
@@ -651,12 +707,17 @@
           "foundOn": "https://rascani.md/"
         },
         {
+          "url": "https://rascani.md/lista-candidatilor-care-au-promovat-proba-scrisa-din-cadrul-concursului-organizat-pentru-ocuparea-functiei-publice-vacante-de-specialista-principala-sectia-arhitectura-si-urbanism",
+          "status": 404,
+          "foundOn": "https://rascani.md/"
+        },
+        {
           "url": "https://rascani.md/lista-candidatilor-care-au-promovat-concursul-pentru-ocuparea-functiei-publice-vacante-de-specialista-principala-sectia-arhitectura-si-urbanism",
           "status": 404,
           "foundOn": "https://rascani.md/"
         },
         {
-          "url": "https://rascani.md/lista-candidatilor-care-au-promovat-proba-scrisa-din-cadrul-concursului-organizat-pentru-ocuparea-functiei-publice-vacante-de-specialista-principala-sectia-arhitectura-si-urbanism",
+          "url": "https://rascani.md/comisiile-de-specialitate-din-cadrul-preturii-sectorului-rascani-municipiul-chisinau",
           "status": 404,
           "foundOn": "https://rascani.md/"
         },
@@ -671,11 +732,6 @@
           "foundOn": "https://rascani.md/"
         },
         {
-          "url": "https://rascani.md/comisiile-de-specialitate-din-cadrul-preturii-sectorului-rascani-municipiul-chisinau",
-          "status": 404,
-          "foundOn": "https://rascani.md/"
-        },
-        {
           "url": "https://rascani.md/sectia-agenti-constatatori",
           "status": 404,
           "foundOn": "https://rascani.md/"
@@ -683,11 +739,6 @@
         {
           "url": "https://rascani.md/organigrama2",
           "status": 404,
-          "foundOn": "https://rascani.md/"
-        },
-        {
-          "url": "https://rascani.md/SERVICII%20SECTOR-",
-          "status": 403,
           "foundOn": "https://rascani.md/"
         },
         {
@@ -711,24 +762,24 @@
           "foundOn": "https://rascani.md/"
         },
         {
-          "url": "https://rascani.md/informatii-publice/integritate-si-anticoruptie",
-          "status": 404,
+          "url": "https://rascani.md/SERVICII%20SECTOR-",
+          "status": 403,
           "foundOn": "https://rascani.md/"
         },
         {
-          "url": "https://rascani.md/informatii-publice/consultari-publice",
+          "url": "https://rascani.md/informatii-publice/integritate-si-anticoruptie",
           "status": 404,
           "foundOn": "https://rascani.md/"
         }
       ],
       "wp": false,
       "status": 200,
-      "ms": 908,
-      "latestContentAt": "2026-12-08T11:39:37.000Z"
+      "ms": 1135,
+      "latestContentAt": "2026-12-08T16:13:59.000Z"
     },
     {
       "sourceId": "pretura-buiucani",
-      "checkedAt": "2026-12-08T11:32:13.446Z",
+      "checkedAt": "2026-12-09T12:12:46.093Z",
       "ok": true,
       "tls": "ok",
       "docCount": 113,
@@ -736,41 +787,82 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 1020,
+      "ms": 774,
       "contactUrl": "https://preturabuiucani.md/contacte",
       "latestContentAt": "2026-12-07T14:14:00.000Z"
     },
     {
       "sourceId": "comert",
-      "checkedAt": "2026-12-08T11:32:16.721Z",
+      "checkedAt": "2026-12-09T12:12:46.442Z",
       "ok": true,
       "tls": "ok",
-      "docCount": 32,
+      "docCount": 19,
       "quarantined": 0,
-      "brokenLinks": [],
+      "brokenLinks": [
+        {
+          "url": "https://comert.chisinau.md/serviciu-presa/noutati/decizia-nr-12-1-din-23-iulie-2020-cu-privire-la-aprobarea-conceptului-privind-desf-urarea-comer-ului-ambulant-stradal-n-or-chi-in-u",
+          "status": 502,
+          "foundOn": "https://comert.chisinau.md/"
+        },
+        {
+          "url": "https://comert.chisinau.md/directia/regulamentul-directiei",
+          "status": 502,
+          "foundOn": "https://comert.chisinau.md/"
+        },
+        {
+          "url": "https://comert.chisinau.md/categorie/transparenta-integritate-si-anticoruptie/transparenta-in-procesul-decizional",
+          "status": 502,
+          "foundOn": "https://comert.chisinau.md/"
+        },
+        {
+          "url": "https://comert.chisinau.md/directia/aparatul-directiei",
+          "status": 502,
+          "foundOn": "https://comert.chisinau.md/"
+        },
+        {
+          "url": "https://comert.chisinau.md/categorie/transparenta-integritate-si-anticoruptie/informatie-privind-cheltuielile-efectuate-de-catre-directia-generala-economie-comert-si-turism",
+          "status": 502,
+          "foundOn": "https://comert.chisinau.md/"
+        },
+        {
+          "url": "https://comert.chisinau.md/taxe-locale",
+          "status": 502,
+          "foundOn": "https://comert.chisinau.md/"
+        },
+        {
+          "url": "https://comert.chisinau.md/categorie/transparenta-integritate-si-anticoruptie/achizitii-publice",
+          "status": 502,
+          "foundOn": "https://comert.chisinau.md/"
+        },
+        {
+          "url": "https://comert.chisinau.md/categorie/program-de-activitate",
+          "status": 502,
+          "foundOn": "https://comert.chisinau.md/"
+        }
+      ],
       "wp": false,
       "status": 200,
-      "ms": 2199,
+      "ms": 7101,
       "contactUrl": "https://comert.chisinau.md/contacteaza-directia",
       "latestContentAt": "2026-11-27T07:16:42.000Z"
     },
     {
       "sourceId": "visit",
-      "checkedAt": "2026-12-08T11:32:19.496Z",
+      "checkedAt": "2026-12-09T12:12:47.134Z",
       "ok": true,
       "tls": "ok",
-      "docCount": 41,
+      "docCount": 39,
       "quarantined": 0,
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 1952,
+      "ms": 1598,
       "contactUrl": "https://visit.chisinau.md/faq",
-      "latestContentAt": "2026-12-07T12:13:22.000Z"
+      "latestContentAt": "2026-12-09T11:33:24.000Z"
     },
     {
       "sourceId": "invest",
-      "checkedAt": "2026-12-08T11:32:25.796Z",
+      "checkedAt": "2026-12-09T12:12:55.440Z",
       "ok": true,
       "tls": "ok",
       "docCount": 77,
@@ -784,13 +876,13 @@
       ],
       "wp": true,
       "status": 200,
-      "ms": 1725,
+      "ms": 1670,
       "contactUrl": "https://invest.chisinau.md/contacte",
       "latestContentAt": "2026-12-04T14:34:59.000Z"
     },
     {
       "sourceId": "startup",
-      "checkedAt": "2026-12-08T11:32:25.841Z",
+      "checkedAt": "2026-12-09T12:13:07.295Z",
       "ok": true,
       "tls": "ok",
       "docCount": 1,
@@ -798,12 +890,12 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 811,
+      "ms": 580,
       "contactUrl": "https://proiecte.chisinau.md/ro/contact"
     },
     {
       "sourceId": "etineret",
-      "checkedAt": "2026-12-08T11:32:27.219Z",
+      "checkedAt": "2026-12-09T12:13:08.313Z",
       "ok": true,
       "tls": "ok",
       "docCount": 73,
@@ -811,13 +903,13 @@
       "brokenLinks": [],
       "wp": true,
       "status": 200,
-      "ms": 1922,
+      "ms": 1803,
       "contactUrl": "https://e-tineret.md/contact",
-      "latestContentAt": "2026-12-07T15:15:17.000Z"
+      "latestContentAt": "2026-12-08T17:24:39.000Z"
     },
     {
       "sourceId": "infocom",
-      "checkedAt": "2026-12-08T11:32:46.336Z",
+      "checkedAt": "2026-12-09T12:13:08.421Z",
       "ok": true,
       "tls": "none",
       "docCount": 20,
@@ -825,30 +917,20 @@
       "brokenLinks": [],
       "wp": false,
       "status": 200,
-      "ms": 1834,
+      "ms": 1080,
       "contactUrl": "http://www.infocom.md/pagina/contact.html",
       "latestContentAt": "2024-04-17"
     },
     {
       "sourceId": "liftservice",
-      "checkedAt": "2026-12-08T11:32:50.411Z",
+      "checkedAt": "2026-12-09T12:13:19.919Z",
       "ok": true,
       "tls": "ok",
       "docCount": 26,
       "quarantined": 0,
       "brokenLinks": [
         {
-          "url": "https://liftservice.md/activitatea/galerie-foto",
-          "status": 404,
-          "foundOn": "https://liftservice.md/"
-        },
-        {
           "url": "https://liftservice.md/administratia-directiei",
-          "status": 404,
-          "foundOn": "https://liftservice.md/"
-        },
-        {
-          "url": "https://liftservice.md/date-istorice",
           "status": 404,
           "foundOn": "https://liftservice.md/"
         },
@@ -858,12 +940,17 @@
           "foundOn": "https://liftservice.md/"
         },
         {
-          "url": "https://liftservice.md/activitatea/presa",
+          "url": "https://liftservice.md/date-istorice",
           "status": 404,
           "foundOn": "https://liftservice.md/"
         },
         {
-          "url": "https://liftservice.md/instruiri-practice-la-intreprindere",
+          "url": "https://liftservice.md/activitatea/galerie-foto",
+          "status": 404,
+          "foundOn": "https://liftservice.md/"
+        },
+        {
+          "url": "https://liftservice.md/activitatea/presa",
           "status": 404,
           "foundOn": "https://liftservice.md/"
         },
@@ -873,22 +960,22 @@
           "foundOn": "https://liftservice.md/"
         },
         {
-          "url": "https://liftservice.md/felicitari-238",
-          "status": 404,
-          "foundOn": "https://liftservice.md/"
-        },
-        {
           "url": "https://liftservice.md/cu-siguranta-la-diferite-inaltimi",
           "status": 404,
           "foundOn": "https://liftservice.md/"
         },
         {
-          "url": "https://liftservice.md/reparatia-cabinelor-ascensoarelor-din-blocurile-de-locuit",
+          "url": "https://liftservice.md/instruiri-practice-la-intreprindere",
           "status": 404,
           "foundOn": "https://liftservice.md/"
         },
         {
-          "url": "https://liftservice.md/documente-strategice/plan",
+          "url": "https://liftservice.md/felicitari-238",
+          "status": 404,
+          "foundOn": "https://liftservice.md/"
+        },
+        {
+          "url": "https://liftservice.md/reparatia-cabinelor-ascensoarelor-din-blocurile-de-locuit",
           "status": 404,
           "foundOn": "https://liftservice.md/"
         },
@@ -903,17 +990,12 @@
           "foundOn": "https://liftservice.md/"
         },
         {
+          "url": "https://liftservice.md/documente-strategice/plan",
+          "status": 404,
+          "foundOn": "https://liftservice.md/"
+        },
+        {
           "url": "https://liftservice.md/la-multi-ani-chisinau",
-          "status": 404,
-          "foundOn": "https://liftservice.md/"
-        },
-        {
-          "url": "https://liftservice.md/aviz-197",
-          "status": 404,
-          "foundOn": "https://liftservice.md/"
-        },
-        {
-          "url": "https://liftservice.md/declaratie-managerala",
           "status": 404,
           "foundOn": "https://liftservice.md/"
         },
@@ -923,7 +1005,22 @@
           "foundOn": "https://liftservice.md/"
         },
         {
+          "url": "https://liftservice.md/declaratie-managerala",
+          "status": 404,
+          "foundOn": "https://liftservice.md/"
+        },
+        {
           "url": "https://liftservice.md/plan-de-actiuni-privind-masurile-de-economisire-a-resurselor-energetice",
+          "status": 404,
+          "foundOn": "https://liftservice.md/"
+        },
+        {
+          "url": "https://liftservice.md/aviz-197",
+          "status": 404,
+          "foundOn": "https://liftservice.md/"
+        },
+        {
+          "url": "https://liftservice.md/Raport-Chieltuieli-iulie-2026",
           "status": 404,
           "foundOn": "https://liftservice.md/"
         },
@@ -938,12 +1035,7 @@
           "foundOn": "https://liftservice.md/"
         },
         {
-          "url": "https://liftservice.md/Raport-Chieltuieli-iulie-2026",
-          "status": 404,
-          "foundOn": "https://liftservice.md/"
-        },
-        {
-          "url": "https://liftservice.md/decizia-consiliului-municipal-balti-nr-1616-din-25112022",
+          "url": "https://liftservice.md/posturi-vacante",
           "status": 404,
           "foundOn": "https://liftservice.md/"
         },
@@ -958,14 +1050,14 @@
           "foundOn": "https://liftservice.md/"
         },
         {
-          "url": "https://liftservice.md/posturi-vacante",
+          "url": "https://liftservice.md/reparatie-incapere-de-serviciu-bd-moscova-14",
           "status": 404,
           "foundOn": "https://liftservice.md/"
         }
       ],
       "wp": false,
       "status": 200,
-      "ms": 2006,
+      "ms": 907,
       "contactUrl": "https://liftservice.md/CONTACTEro",
       "latestContentAt": "2026-12-07T10:26:19.000Z"
     }
